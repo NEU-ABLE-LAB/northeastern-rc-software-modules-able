@@ -1,0 +1,7 @@
+able-dev=0.1.2-beta
+code-server=4.138.0
+gh=2.101.0
+gh-extension=yahsan2/gh-sub-issue
+opencode=1.18.32
+codex=0.156.1
+claude-code=2.1.281
